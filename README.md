@@ -54,11 +54,11 @@ block-beta
 
 ```bash
 # Clone the repository with submodules
-git clone --recursive https://github.com/stevanStevic/lopcore.git
+git clone --recursive https://github.com/LopTech-HQ/lopcore.git
 
 # Or add as submodule to your project
 cd /path/to/your/project/components/
-git submodule add https://github.com/stevanStevic/lopcore.git
+git submodule add https://github.com/LopTech-HQ/lopcore.git
 git submodule update --init --recursive
 ```
 
