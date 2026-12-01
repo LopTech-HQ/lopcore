@@ -68,7 +68,7 @@ contributing.
 ```bash
 # Install ESP-IDF v5.2+
 # Clone LopCore
-git clone https://github.com/stevanStevic/lopcore.git
+git clone https://github.com/LopTech-HQ/lopcore.git
 cd lopcore
 ```
 

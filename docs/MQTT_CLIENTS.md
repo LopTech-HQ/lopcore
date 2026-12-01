@@ -508,5 +508,5 @@ CoreMQTT has smaller code size for the MQTT layer. TLS dependencies are similar.
 
 For issues, questions, or contributions:
 
-- GitHub Issues: https://github.com/stevanStevic/lopcore/issues
-- Documentation: https://github.com/stevanStevic/lopcore/tree/develop/docs
+- GitHub Issues: https://github.com/LopTech-HQ/lopcore/issues
+- Documentation: https://github.com/LopTech-HQ/lopcore/tree/develop/docs
